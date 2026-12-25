@@ -379,6 +379,9 @@ export function App() {
         <BackupModal
           totalPlaces={places.length}
           customRegionCount={customRegions.length}
+          regions={allRegions}
+          activeRegion={activeRegion}
+          existingPlaces={places}
           onImport={handleImportBackup}
           onClose={() => setBackupOpen(false)}
         />

@@ -106,10 +106,10 @@ export function Header({
           type="button"
           className="btn-ghost"
           onClick={onOpenBackup}
-          title="Export, import, or sync backup JSON"
+          title="Import from Google Maps / Timeline or export backup JSON"
         >
           <Download size={14} />
-          <span className="hide-sm">Backup</span>
+          <span className="hide-sm">Import / Backup</span>
         </button>
 
         <button type="button" className="btn-primary" onClick={onOpenAddPlace}>
